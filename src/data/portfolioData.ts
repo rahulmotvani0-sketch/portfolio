@@ -213,6 +213,77 @@ export const PROJECTS: ProjectCaseStudy[] = [
     }
   },
   {
+    id: "opentelemetry-sre-resilience-platform",
+    title: "OpenTelemetry & Multi-Window SLO Burn-Rate SRE Platform",
+    subtitle: "Reference implementation of an OpenTelemetry-instrumented Python microservice, OTLP Collector, Prometheus multi-window SLO burn-rate alerts, Grafana Tempo, and a unit-tested Python SRE release-gate CLI.",
+    category: "IaC & SRE",
+    role: "Site Reliability & Platform Engineer",
+    badgeText: "OpenTelemetry / Prometheus / Tempo / Python CLI / SLO Burn-Rate",
+    problem: "Basic threshold alerts (like CPU > 80%) trigger noisy false positives while missing slow error-budget exhaustion across distributed microservices without trace-to-log correlation.",
+    businessContext: "Built as a reproducible local reference stack demonstrating Google SRE-style multi-window error-budget burn-rate alerting (99.9% SLO), OpenTelemetry OTLP instrumentation, and automated Python CLI deployment gates.",
+    architectureDescription: "A Python 3.12 FastAPI service instrumented with OpenTelemetry SDK exports OTLP traces and metrics to the OpenTelemetry Collector, which fans out metrics to Prometheus (evaluating 5m/1h fast-burn and 6h slow-burn rules) and traces to Grafana Tempo. A standalone Python SRE CLI queries Prometheus error ratios to pass or block CI/CD releases.",
+    diagramNodes: [
+      { title: "Order Service (FastAPI)", sub: "OTel SDK + JSON Trace Logs", type: "compute" },
+      { title: "OTel Collector", sub: "OTLP gRPC :4317 Batching", type: "gateway" },
+      { title: "Prometheus SLO Engine", sub: "14.4x Fast / 3x Slow Burn", type: "observability" },
+      { title: "Grafana Tempo", sub: "Distributed Trace Storage", type: "database" },
+      { title: "Python SRE Gate CLI", sub: "Error Budget & pytest Suite", type: "security" }
+    ],
+    technologies: [
+      "OpenTelemetry",
+      "Prometheus",
+      "Grafana Tempo",
+      "Python 3.12",
+      "FastAPI",
+      "pytest",
+      "Docker Compose",
+      "Kubernetes",
+      "GitHub Actions"
+    ],
+    implementationSteps: [
+      "Instrumented a FastAPI microservice (`app/main.py`, `app/telemetry.py`) with OpenTelemetry TracerProvider, MeterProvider, and trace_id-correlated JSON logging.",
+      "Configured OpenTelemetry Collector pipelines to export OTLP traces to Grafana Tempo and metrics to Prometheus.",
+      "Authored Prometheus recording and multi-window SLO burn-rate alert rules (`prometheus/slo-rules.yml`) targeting a 99.9% availability SLO.",
+      "Built and unit-tested `cli/sre_slo_cli.py` with 8 `pytest` cases and a GitHub Actions CI pipeline."
+    ],
+    securityConsiderations: [
+      "Containerized service runs as an unprivileged non-root user (`adduser --system app`) with Kubernetes `readOnlyRootFilesystem: true`, `allowPrivilegeEscalation: false`, and `capabilities.drop: [ALL]`.",
+      "Controlled chaos endpoint (`/api/chaos`) scoped strictly for local/staging synthetic resilience testing."
+    ],
+    automationHighlights: [
+      "Unit-tested Python SRE release-gate CLI (`cli/sre_slo_cli.py`) returning exit code 0/1 based on remaining error budget and burn rate.",
+      "GitHub Actions CI running `pytest` and CLI dry-run checks on every commit.",
+      "Turnkey `scripts/simulate-slo-burn.sh` generating baseline traffic, 500 errors, and latency spikes."
+    ],
+    observabilitySetup: [
+      "OpenTelemetry OTLP gRPC export of spans and HTTP request counters.",
+      "Prometheus multi-window recording rules (`rate5m`, `rate1h`, `rate6h`) and Grafana Tempo trace storage."
+    ],
+    reliabilityHighlights: [
+      "Multi-window burn-rate alerting (14.4x fast-burn page + 3x slow-burn ticket) reduces alert fatigue while catching rapid outages.",
+      "8 unit tests (`test_app.py`, `test_sre_slo_cli.py`) verifying endpoint contracts, chaos modes, and error-budget math."
+    ],
+    challengesAndRCA: [
+      {
+        challenge: "Python 3.12 virtual environments omit `pkg_resources` (`setuptools`), causing OpenTelemetry FastAPI auto-instrumentation import errors.",
+        solution: "Pinned `setuptools==75.1.0` in `requirements.txt` and validated full collection and execution across all 8 `pytest` cases in CI."
+      }
+    ],
+    impactAndResults: [
+      "Delivered end-to-end OTel traces, metrics, and trace-correlated logs in a single local Docker Compose stack.",
+      "Verified 8/8 `pytest` unit tests covering FastAPI service routes and Python SRE error-budget CLI logic.",
+      "Added automated SLO burn-rate release-gate evaluation for CI/CD pipelines."
+    ],
+    githubUrl: "https://github.com/rahulmotvani0-sketch/opentelemetry-sre-resilience-platform",
+    liveDemoUrl: "https://github.com/rahulmotvani0-sketch/opentelemetry-sre-resilience-platform#readme",
+    interviewDeepDive: {
+      architectureTradeoffs: "Used OpenTelemetry Collector as a central telemetry router rather than direct app-to-Prometheus scraping so the service remains vendor-neutral across Prometheus, Tempo, and cloud backends.",
+      failureScenarioAndRecovery: "If the OTel Collector is temporarily unavailable, the SDK batch processor drops/retries spans asynchronously without blocking HTTP request handling; if error budget burn exceeds 2x, `sre_slo_cli.py` exits non-zero to halt automated deployments.",
+      costOptimization: "100% open-source local stack (OTel Collector, Prometheus, Tempo, Grafana) with zero commercial APM licensing.",
+      scalingStrategy: "In Kubernetes (`k8s/deployment.yaml`), the OTel Collector scales as a DaemonSet/Deployment tier while `order-service` scales horizontally behind a ReadinessProbe."
+    }
+  },
+  {
     id: "aws-serverless-secure-api",
     title: "AWS Serverless Secure API — WAFv2, API Gateway & Keyless OIDC",
     subtitle: "Production-grade, highly available URL Analytics API provisioned with Terraform IaC, protected via AWS WAFv2 and IAM least-privilege, and deployed through keyless GitHub Actions OIDC federation.",
