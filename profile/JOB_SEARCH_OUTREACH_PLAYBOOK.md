@@ -52,6 +52,54 @@ https://github.com/rahulmotvani0-sketch/kubernetes-zero-trust-admission-shield
 Combined with my hands-on experience in AWS/Azure, Terraform, and EKS/AKS operations, I'd love a quick chat if the team is still interviewing.
 ```
 
+### C. Connection Notes (≤300 chars) & Follow-Up DMs for HR, CTOs & CEOs
+
+> **Note:** LinkedIn connection notes are capped at **300 characters**. Keep daily invites to **10–15/day** (~100/week limit) and personalize `[Company]` / `[Detail]`.
+
+#### 1. Technical Recruiter / HR
+- **Connection Note (214 chars):**
+```text
+Hi [Name], I'm a DevOps & Cloud Engineer (AWS, Azure, Kubernetes, Terraform, DevSecOps) with 4+ years across systems, networking & cloud automation. Would love to connect and stay on your radar for [Company] roles!
+```
+- **Follow-Up DM (After Accepting):**
+```text
+Thanks for connecting, [Name]! I'm exploring DevOps, SRE, and Cloud Infrastructure roles (remote / hybrid).
+
+Here is my portfolio with live architecture & CLI demos: https://rahul.techiking.com
+GitHub: https://github.com/rahulmotvani0-sketch
+
+If [Company] has any upcoming Cloud or DevOps openings, I'd love to share my resume.
+```
+
+#### 2. CTO / VP of Engineering / Head of Infrastructure
+- **Connection Note (243 chars):**
+```text
+Hi [Name], following [Company]'s engineering work in [cloud/SaaS/AI]. I work on Kubernetes, Terraform, OpenTelemetry SLOs, and eBPF/Kyverno security, and love connecting with engineering leaders building reliable platforms.
+```
+- **Follow-Up DM (After Accepting):**
+```text
+Thanks for connecting, [Name]! I'm a DevOps Engineer working across AWS/Azure, Terraform, Kubernetes, and DevSecOps.
+
+I recently open-sourced two reference architectures on K8s admission/eBPF security and OpenTelemetry SLO burn-rate alerting:
+https://github.com/rahulmotvani0-sketch/kubernetes-zero-trust-admission-shield
+
+If your team ever needs hands-on help with cloud reliability, CI/CD security, or observability, I'd value a brief chat.
+```
+
+#### 3. Startup CEO / Founder (10–100 Person Companies)
+- **Connection Note (221 chars):**
+```text
+Hi [Name], great seeing what you're building at [Company]. I'm a DevOps & Cloud Engineer (AWS, Azure, Kubernetes, Terraform, DevSecOps) who enjoys helping fast-moving SaaS teams ship securely and reliably. Let's connect!
+```
+- **Follow-Up DM (After Accepting):**
+```text
+Thanks for connecting, [Name]! Congrats on the momentum at [Company].
+
+I focus on keeping cloud infrastructure fast, secure, and cost-controlled (Terraform IaC, Kubernetes/ECS, GitHub Actions DevSecOps, and Prometheus/OpenTelemetry observability).
+
+Portfolio: https://rahul.techiking.com — if you're scaling infra or hiring in DevOps/SRE, I'd be glad to connect with your team.
+```
+
 ---
 
 ## 4. High-Probability Technical Interview Answers (Panel Trap Questions)
