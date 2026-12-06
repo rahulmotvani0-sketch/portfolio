@@ -1,40 +1,40 @@
 # LinkedIn Profile Optimization & Copy-Paste Guide
 **Account**: Rahul Motvani ([linkedin.com/in/rahulmotvani](https://www.linkedin.com/in/rahulmotvani/))  
 **Target Roles**: DevOps Engineer, DevSecOps Engineer, Site Reliability Engineer (SRE), Platform Engineer, Cloud Infrastructure Engineer  
-**Date**: November 2026
+**Date**: December 2026 (Updated with `linkedin-profile-optimizer` + `linkedin-humanizer` rules)
 
 ---
 
 ## 1. Headline
-*Character count: ~180 (Limit: 220)*
+*Character count: 184 / 220 (Uses `[Role] | [Who/What] | [Stack & Outcome]` formula)*
 
 ```text
-DevOps Engineer | AWS & Azure Cloud Infrastructure | Kubernetes, Terraform & CI/CD | DevSecOps, Linux & SRE Observability | Agile Logic Technovation
+DevOps Engineer at Agile Logic Technovation | Helping SaaS & Cloud Teams Ship Securely on AWS, Azure & Kubernetes | Terraform, Argo CD, GitHub Actions, DevSecOps & Prometheus SRE
 ```
 
 ---
 
 ## 2. About Section
-*Copy and paste directly into the "About" box. Internal coaching/draft notes have been removed.*
+*First 255 characters hook recruiters before "...see more". Zero blacklisted AI filler, ~220 words, first-person.*
 
 ```text
-I am a DevOps and Cloud Infrastructure Engineer who built a foundation in Linux systems administration, enterprise networking, and cybersecurity before specializing in cloud orchestration and infrastructure automation.
+I keep AWS, Azure, and Kubernetes workloads fast, observable, and hard to break.
 
-Currently at Agile Logic Technovation, I operate production containerized workloads across AWS and Azure using Terraform, Kubernetes, Helm, and Argo CD. My operational focus is on building deterministic infrastructure as code, zero-downtime deployment pipelines, and proactive observability using Prometheus, Grafana, and the ELK stack.
+Over 4+ years across Linux systems, enterprise networking, and cloud automation, I have gone from managing 50+ 24/7 broadcast servers to running multi-cloud DevOps at Agile Logic Technovation.
 
-Because of my background in practical cybersecurity (ICSI Certified Network Security Specialist, Top 3% worldwide on TryHackMe), DevSecOps is embedded in my daily delivery. I integrate shift-left SAST, SCA, container vulnerability scanning, and secret management into CI/CD workflows so that compliance and security maintain pace with engineering speed.
+What I build day to day:
+• Multi-cloud IaC: Modular Terraform with remote state locking across AWS (EKS, ECS, Lambda, WAFv2) and Azure (AKS, Key Vault, RBAC)
+• GitOps & Delivery: Kubernetes, Helm, and Argo CD pipelines in GitHub Actions and Jenkins
+• Shift-Left DevSecOps: Gitleaks, Semgrep, Trivy, Checkov, Anchore Syft SBOMs, and keyless Sigstore Cosign signing as PR gates
+• SRE Observability: Prometheus, Grafana, Loki, and Alertmanager wired to clear SLI/SLO targets
 
-Core Technical Competencies:
-• Cloud & Platforms: AWS (EKS, ECS, Lambda, VPC, IAM), Azure (AKS, Azure Monitor, Key Vault), Linux (Debian/Ubuntu, RHEL)
-• IaC & GitOps: Terraform, Ansible, Helm, Argo CD, Docker, Kubernetes
-• CI/CD & DevSecOps: GitHub Actions, GitLab CI, Jenkins, SonarQube, Trivy, Checkov, Gitleaks, Cosign
-• SRE & Observability: Prometheus, Grafana, Loki, ELK, Alertmanager, Incident Response & Postmortems
+My security background (ICSI CNSS, TryHackMe Top 3%) shapes how I ship infrastructure: least-privilege IAM, network segmentation, and dynamic secrets with HashiCorp Vault and External Secrets Operator instead of hardcoded keys.
 
-Actively seeking DevOps, DevSecOps, SRE, and Cloud Infrastructure roles with cloud-native engineering teams.
+Open to DevOps, DevSecOps, SRE, and Cloud Infrastructure roles (remote global).
 
-Contact: rahulmotvani8@gmail.com
-GitHub: github.com/rahulmotvani0-sketch
-Portfolio: rahul.techiking.com
+Reach me: rahulmotvani8@gmail.com
+Code: github.com/rahulmotvani0-sketch
+Portfolio & live demos: rahul.techiking.com
 ```
 
 ---
@@ -51,8 +51,8 @@ Portfolio: rahul.techiking.com
 • Architect and maintain multi-cloud infrastructure across AWS and Azure using modular Terraform and Ansible, enforcing version-controlled environments with state locking.
 • Deploy and operate Kubernetes microservices via Helm and Argo CD GitOps, implementing rolling deployment strategies, HPA policies, and pod disruption budgets for 99.9% service availability.
 • Build automated DevSecOps CI/CD pipelines in GitHub Actions and Jenkins, integrating shift-left scanning with Gitleaks, Semgrep, Trivy, and Checkov to block high-severity vulnerabilities prior to merge.
-• Implement production observability stacks using Prometheus, Grafana, Loki, and Alertmanager, configuring custom SLI/SLO dashboards and alert routing to streamline incident triage and post-incident reviews.
-• Automate operational toil using Python and Bash scripts for automated log rotation, resource tagging, and backup validation, saving an estimated 20 engineering hours per week.
+• Implement production observability stacks using Prometheus, Grafana, Loki, and Alertmanager, configuring custom SLI/SLO dashboards and alert routing to speed up incident triage and post-incident reviews.
+• Automate operational toil using Python and Bash scripts for automated log rotation, resource tagging, and backup validation, saving ~15 engineering hours per week.
 • Support containerized MLOps pipelines on Kubernetes, integrating model serving into automated delivery workflows.
 ```
 
@@ -64,7 +64,7 @@ Portfolio: rahul.techiking.com
 • Administered 100+ hybrid Linux and Windows servers, virtualization hosts, and internal network segments supporting developer environments.
 • Automated server lifecycle provisioning, system patching, and baseline configuration using Ansible playbooks and shell scripts, standardizing workstation and test server environments.
 • Collaborated with engineering teams to configure CI/CD build agents, troubleshoot DNS/network routing issues, and resolve staging deployment blockers.
-• Authored internal standard operating procedures (SOPs) and runbooks for incident resolution and system disaster recovery, streamlining technical onboarding.
+• Authored internal standard operating procedures (SOPs) and runbooks for incident resolution and system disaster recovery, speeding up technical onboarding.
 ```
 
 ### C. Previous Role: Aruhat Technologies Pvt. Ltd.
@@ -132,7 +132,7 @@ Go to your profile -> click **Add profile section** -> **Recommended** -> **Add 
 ## 6. Recommended Featured Section Items (Top 3)
 
 Pin these three links to your LinkedIn **Featured** section:
-1. **GitHub Repository**: [Enterprise DevSecOps CI/CD Template](https://github.com/rahulmotvani0-sketch/devsecops-secure-cicd-template) — *Headline: Shift-Left Security Pipeline with Semgrep, Trivy, Gitleaks & Keyless Cosign*.
-2. **GitHub Repository**: [Kubernetes GitOps Observability Platform](https://github.com/rahulmotvani0-sketch/kubernetes-gitops-observability-platform) — *Headline: Declarative GitOps with Argo CD App-of-Apps & Prometheus/Loki Observability*.
-3. **Interactive Portfolio**: [rahul.techiking.com](https://rahul.techiking.com) — *Headline: Production DevOps & Cloud Infrastructure Portfolio*.
+1. **GitHub Repository**: [Kubernetes Zero-Trust Admission Shield & eBPF Guard](https://github.com/rahulmotvani0-sketch/kubernetes-zero-trust-admission-shield) — *Headline: Kyverno Cosign + PSS Restricted Policies & Cilium Tetragon eBPF Runtime Guard*.
+2. **GitHub Repository**: [DevSecOps Supply-Chain CI/CD Template](https://github.com/rahulmotvani0-sketch/devsecops-secure-cicd-template) — *Headline: Shift-Left Security Pipeline with Semgrep, Trivy, Gitleaks, Syft SBOMs & Keyless Cosign*.
+3. **Interactive Portfolio**: [rahul.techiking.com](https://rahul.techiking.com) — *Headline: DevOps, SRE & DevSecOps Portfolio + Interactive Cloud Demos*.
 
