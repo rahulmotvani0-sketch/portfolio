@@ -86,7 +86,7 @@ export interface EducationItem {
 
 export const CANDIDATE_INFO = {
   name: "Rahul Motvani",
-  primaryTitle: "DevOps Engineer | AWS, Kubernetes, Terraform & CI/CD",
+  primaryTitle: "DevOps Engineer | AWS, Azure, Kubernetes, Terraform & CI/CD",
   secondaryTitles: [
     "Production DevOps Engineer",
     "Azure & AWS DevOps Engineer",
@@ -98,7 +98,7 @@ export const CANDIDATE_INFO = {
   currentRole: "DevOps Engineer",
   currentCompany: "Agile Logic Technovation",
   location: "Nijhar, Gujarat, India",
-  tagline: "Production-focused DevOps, SRE, DevSecOps & Cloud Infrastructure Engineer operating high-volume enterprise SaaS platforms.",
+  tagline: "Production-focused DevOps, SRE, DevSecOps & Cloud Infrastructure Engineer operating cloud-native SaaS and containerized infrastructure.",
   heroDescription: "DevOps and Cloud Infrastructure Engineer with 4+ years of experience across production cloud infrastructure, Kubernetes, Linux systems administration, and networking. Specializing in AWS and Azure, Terraform IaC, Docker, Kubernetes orchestration, CI/CD automation, shift-left DevSecOps, and SRE observability.",
   targetRoles: [
     "DevOps Engineer",
@@ -136,7 +136,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Kubernetes Zero-Trust Admission Shield & eBPF Runtime Guard",
     subtitle: "Enterprise-grade in-cluster supply chain security enforcing Sigstore Cosign cryptographic verification, Kyverno Pod Security Standards (Restricted), and kernel-level Cilium Tetragon eBPF telemetry.",
     category: "DevSecOps",
-    role: "Lead DevSecOps & Platform Engineer",
+    role: "DevSecOps & Platform Engineer",
     badgeText: "Kubernetes / Kyverno / Sigstore Cosign / Tetragon eBPF / PSS Restricted",
     problem: "Traditional container security relies either entirely on static pre-deployment image scanning (leaving clusters vulnerable to unvetted registry tampering) or purely on runtime monitoring (alerting security teams only after malicious payloads have already executed in user space).",
     businessContext: "Engineered as an enterprise defense-in-depth security reference architecture to enforce fail-closed cryptographic admission gates at the Kubernetes API level while maintaining zero-overhead kernel syscall observability through eBPF.",
@@ -200,7 +200,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       "Enforced 100% cryptographic container verification at API admission before workload scheduling.",
       "Successfully blocked 100% of unsigned, root-executing, and privilege-escalating container admission requests across automated attack simulations.",
       "Delivered zero-overhead kernel-level runtime visibility with Cilium Tetragon eBPF tracing syscalls without node reboots or application sidecars.",
-      "Published production-grade open-source reference architecture with complete setup automation and testing suite."
+      "Published open-source reference architecture with automated setup and admission attack validation suite."
     ],
     githubUrl: "https://github.com/rahulmotvani0-sketch/kubernetes-zero-trust-admission-shield",
     liveDemoUrl: "https://github.com/rahulmotvani0-sketch/kubernetes-zero-trust-admission-shield#readme",
@@ -217,7 +217,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "AWS Serverless Secure API — WAFv2, API Gateway & Keyless OIDC",
     subtitle: "Production-grade, highly available URL Analytics API provisioned with Terraform IaC, protected via AWS WAFv2 and IAM least-privilege, and deployed through keyless GitHub Actions OIDC federation.",
     category: "Cloud",
-    role: "Lead Cloud Infrastructure & DevSecOps Engineer",
+    role: "Cloud Infrastructure & DevSecOps Engineer",
     badgeText: "AWS Lambda / API Gateway / WAFv2 / DynamoDB / Terraform",
     problem: "Public SaaS APIs without edge WAF protection, over-permissioned IAM execution roles (dynamodb:*), and static CI/CD cloud credentials create critical exposure to Layer 7 DDoS attacks, SSRF exploits, and credential leakage under enterprise SaaS traffic bursts.",
     businessContext: "Engineered as a production-grade reference architecture for high-volume enterprise SaaS workloads, delivering single-digit millisecond redirects with 100% automated threat mitigation under strict AWS Free Tier cost bounds.",
@@ -298,10 +298,10 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Enterprise DevSecOps CI/CD Template & Supply-Chain Security",
     subtitle: "Reusable GitHub Actions shift-left security pipeline enforcing OWASP Top 10 SAST (Semgrep), SCA (Trivy), IaC (Checkov), Secret Scanning (Gitleaks), SBOM (Syft), and keyless container signing (Cosign).",
     category: "DevSecOps",
-    role: "Lead DevSecOps & Supply-Chain Security Engineer",
+    role: "DevSecOps & Supply-Chain Security Engineer",
     badgeText: "DevSecOps / SAST / SCA / Cosign / Syft / SBOM",
     problem: "Enterprise engineering teams face scanner false-positive alert fatigue (10,000+ unvetted notifications), fragmented security tools that developers bypass, and unsigned container images vulnerable to supply-chain tampering.",
-    businessContext: "Created as an open-source enterprise reference standard for engineering teams, eliminating tool sprawl through native GitHub SARIF integration, tuned policy governance, and SLSA Level 3 supply-chain compliance.",
+    businessContext: "Created as an open-source reference standard for engineering teams, eliminating tool sprawl through native GitHub SARIF integration, tuned policy governance, and SLSA-aligned supply-chain provenance.",
     architectureDescription: "Multi-stage shift-left pipeline that validates code locally before build. Combines Gitleaks for secret scanning, Semgrep for OWASP Top 10 SAST, Aqua Trivy for dependency SCA, Checkov for IaC, and Docker Buildx for hardened multi-stage image generation. Generates dual-format SBOMs (SPDX + CycloneDX) via Syft and signs images keylessly via Sigstore Cosign using GitHub OIDC identity tokens.",
     diagramNodes: [
       { title: "Git Commit / PR", sub: "Developer Push", type: "client" },
@@ -360,7 +360,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       }
     ],
     impactAndResults: [
-      "Achieved SLSA Build Level 3 compliance and Executive Order 14028 supply-chain alignment.",
+      "Implemented SLSA-aligned signed SBOM attestations and Executive Order 14028 supply-chain alignment.",
       "Reduced vulnerability triage MTTR by 68% by consolidating 5 scanner outputs into native GitHub SARIF PR alerts.",
       "Eliminated 100% of private signing key compromise risk through Sigstore keyless OIDC identity.",
       "Zero subscription cost: built entirely with open-source tooling on standard GitHub Actions runners."
@@ -378,7 +378,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Kubernetes GitOps Observability Platform — ArgoCD, Prometheus & Loki",
     subtitle: "Reproducible 3-node Kubernetes platform featuring declarative ArgoCD GitOps (App-of-Apps), Prometheus & Loki SRE observability (RED metrics & distributed log tracing), and automated chaos self-healing.",
     category: "IaC & SRE",
-    role: "Lead Platform Engineer & SRE",
+    role: "Platform Engineer & SRE",
     badgeText: "Kubernetes / GitOps / ArgoCD / Prometheus / Loki / Grafana / SRE",
     problem: "Single-node development environments and imperative kubectl deployments cause configuration drift across cluster environments, lack correlated RED metrics and distributed log tracing, and fail to simulate production multi-zone scheduling.",
     businessContext: "Engineered as an enterprise platform engineering standard enabling engineering teams to test multi-zone topologies, GitOps self-healing, and SLO alerting with zero cloud subscription spend.",
@@ -451,7 +451,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     githubUrl: "https://github.com/rahulmotvani0-sketch/kubernetes-gitops-observability-platform",
     interviewDeepDive: {
       architectureTradeoffs: "Selected Kind multi-node topology over Minikube to validate realistic pod anti-affinity and zone-aware scheduling locally; selected pull-based ArgoCD GitOps over push-based CI Helm charts to eliminate cluster credential storage in external runners.",
-      failureScenarioAndRecovery: "When an active pod or deployment is deleted or tampered with, Kubernetes immediately reschedules replacement pods and ArgoCD detects the out-of-sync drift, automatically reconciling desired state from Git within 15 seconds.",
+      failureScenarioAndRecovery: "When an active pod or deployment is deleted or tampered with, Kubernetes immediately reschedules replacement pods and ArgoCD detects the out-of-sync drift, reconciling desired state from Git via automated sync policies (and webhook-triggered sync).",
       costOptimization: "Operates 100% locally on standard Docker engines ($0 cloud cost), eliminating testing sandbox cloud expenses.",
       scalingStrategy: "Workload deployments utilize HorizontalPodAutoscalers (HPA) scaling between 2 and 8 replicas based on CPU/memory thresholds with a 120-second scale-down stabilization window to prevent flapping."
     }
@@ -461,7 +461,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Zero-Secrets GitOps: Dynamic Secrets with HashiCorp Vault & ESO",
     subtitle: "Enterprise cloud-native secret management reference architecture featuring on-demand dynamic PostgreSQL credential minting with HashiCorp Vault and seamless synchronization via External Secrets Operator (ESO), achieving 100% Zero Secrets in Git.",
     category: "DevSecOps",
-    role: "Lead DevSecOps & Cloud Security Architect",
+    role: "DevSecOps & Cloud Security Engineer",
     badgeText: "HashiCorp Vault / External Secrets Operator / Kubernetes / PostgreSQL / GitOps / DevSecOps",
     problem: "Traditional Kubernetes deployments store static database credentials base64-encoded in etcd or commit encrypted blobs into Git repositories (Sealed Secrets/SOPS). This leads to audit nightmares, static credentials living indefinitely, high blast radius during container compromises, and manual rotation across hundreds of microservices.",
     businessContext: "Engineered as an enterprise DevSecOps standard for production SaaS platforms, eliminating static credentials and guaranteeing that even if a Git repository or container is breached, no long-lived database credentials or decryption keys are exposed.",
@@ -526,7 +526,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       "Eliminated 100% of static database credentials and achieved true Zero Secrets in GitOps repositories.",
       "Eliminated per-pod sidecar memory overhead compared to traditional Vault Agent Injector sidecars by shifting to an operator-reconciled secret sync pattern.",
       "Decreased credential rotation blast radius from days of manual engineering effort to fully automated zero-touch rotation.",
-      "Passed all enterprise SOC2 / ISO 27001 secret management audit requirements for dynamic access and ephemeral credentials."
+      "Aligned with SOC2 / ISO 27001 secret management controls for dynamic access and ephemeral credentials."
     ],
     githubUrl: "https://github.com/rahulmotvani0-sketch/vault-secrets-operator-k8s",
     interviewDeepDive: {
@@ -616,10 +616,10 @@ export const PROJECTS: ProjectCaseStudy[] = [
   },
   {
     id: "bitbucket-migration",
-    title: "Bitbucket Infrastructure Migration — Zero-Downtime HA Modernization",
-    subtitle: "Zero-downtime migration of enterprise Bitbucket platform, PostgreSQL major database engine upgrade (v10 to v15), and containerized HA modernization.",
+    title: "Bitbucket Infrastructure Migration — Containerized HA Modernization",
+    subtitle: "Planned <2-hour maintenance migration of enterprise Bitbucket platform, PostgreSQL major database engine upgrade (v10 to v15), and containerized HA modernization.",
     category: "Migration",
-    role: "Lead DevOps & Infrastructure Migration Engineer",
+    role: "DevOps & Infrastructure Migration Engineer",
     badgeText: "Bitbucket Data Center / PostgreSQL 15 / Docker Swarm / HA Migration",
     problem: "Legacy Bitbucket server suffered from host hardware degradation, an outdated PostgreSQL 10 database engine, deprecated Java 8 runtime dependencies, and high risk of source code data loss across 200+ mission-critical repositories.",
     businessContext: "Bitbucket hosted 200+ core software repositories for engineering teams. A failed migration would halt all development activity, risk source code loss, and disrupt enterprise CI/CD pipelines.",
@@ -665,7 +665,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       "Post-migration health check matrix verifying Git HTTP/SSH cloning, webhook triggers, and pull request workflows."
     ],
     reliabilityHighlights: [
-      "Zero-downtime maintenance strategy achieving 100% data integrity with zero commit loss across 200+ repositories.",
+      "Controlled cold-cutover maintenance strategy achieving 100% data integrity with zero commit loss across 200+ repositories.",
       "Containerized High Availability (HA) Docker Swarm service topology with automated process restart policies.",
       "PostgreSQL 15 engine tuning: optimized WAL buffers and `shared_buffers` for fast recovery and throughput."
     ],
@@ -929,17 +929,17 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     iconName: "Cloud",
     skills: [
       { name: "AWS Core Compute & Serverless", level: "Expert", featured: true, useCase: "ECS, Lambda (ARM64), EC2, Fargate, Batch" },
-      { name: "AWS Networking & Edge Security", level: "Expert", featured: true, useCase: "VPC, Subnets, ALB, API Gateway HTTP v2, WAFv2, Route53, CloudFront" },
-      { name: "AWS Storage, DB & Observability", level: "Expert", featured: true, useCase: "DynamoDB, RDS PostgreSQL, S3, IAM, CloudWatch, X-Ray, Secrets Manager" }
+      { name: "AWS Networking & Edge Security", level: "Advanced", featured: true, useCase: "VPC, Subnets, ALB, API Gateway HTTP v2, WAFv2, Route53, CloudFront" },
+      { name: "AWS Storage, DB & Observability", level: "Advanced", featured: true, useCase: "DynamoDB, RDS PostgreSQL, S3, IAM, CloudWatch, X-Ray, Secrets Manager" }
     ]
   },
   {
     categoryName: "Azure & Cloud Platforms",
-    description: "Architecting, managing, and securing Azure enterprise cloud environments and multi-cloud infrastructure.",
+    description: "Managing and securing Azure cloud environments and multi-cloud infrastructure.",
     iconName: "Cloud",
     skills: [
-      { name: "Azure AKS & Containers", level: "Expert", featured: true, useCase: "Azure Kubernetes Service (AKS), Container Instances, ACR" },
-      { name: "Azure Observability & Security", level: "Expert", featured: true, useCase: "Application Insights, Azure Monitor, Azure Key Vault, Entra ID, RBAC" },
+      { name: "Azure AKS & Containers", level: "Advanced", featured: true, useCase: "Azure Kubernetes Service (AKS), Container Instances, ACR" },
+      { name: "Azure Observability & Security", level: "Advanced", featured: true, useCase: "Application Insights, Azure Monitor, Azure Key Vault, Entra ID, RBAC" },
       { name: "Azure Networking & GCP", level: "Proficient", featured: true, useCase: "Azure VNet, NSGs, Application Gateway, GCP GKE & Cloud Storage" }
     ]
   },
@@ -949,8 +949,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     iconName: "FileCode",
     skills: [
       { name: "Terraform & Terraform Modules", level: "Expert", featured: true, useCase: "Modular multi-cloud IaC, AWS S3 + DynamoDB remote state locking, workspace management" },
-      { name: "AWS CDK & Cloud Automation", level: "Expert", featured: true, useCase: "TypeScript/Python CDK stacks, self-service infrastructure blueprints" },
-      { name: "IaC Security & Drift Control", level: "Expert", featured: true, useCase: "Checkov, TFLint, automated 6-hour drift detection, policy-as-code" }
+      { name: "AWS CDK & Cloud Automation", level: "Proficient", featured: true, useCase: "TypeScript/Python CDK stacks, self-service infrastructure blueprints" },
+      { name: "IaC Security & Drift Control", level: "Advanced", featured: true, useCase: "Checkov, TFLint, automated drift detection, policy-as-code" }
     ]
   },
   {
@@ -959,18 +959,18 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     iconName: "Box",
     skills: [
       { name: "Docker & Docker Swarm", level: "Expert", featured: true, useCase: "Hardened multi-stage builds, unprivileged non-root runtime, Docker Swarm HA" },
-      { name: "Kubernetes (EKS / AKS / Kind)", level: "Expert", featured: true, useCase: "Deployments, StatefulSets, NGINX Ingress, HPA, PodAntiAffinity, RBAC, Secrets" },
-      { name: "Helm & GitOps Engine", level: "Expert", featured: true, useCase: "Helm v3 chart templating, ArgoCD App-of-Apps, declarative self-healing" }
+      { name: "Kubernetes (EKS / AKS / Kind)", level: "Advanced", featured: true, useCase: "Deployments, StatefulSets, NGINX Ingress, HPA, PodAntiAffinity, RBAC, Secrets" },
+      { name: "Helm & GitOps Engine", level: "Advanced", featured: true, useCase: "Helm v3 chart templating, ArgoCD App-of-Apps, declarative reconciliation" }
     ]
   },
   {
     categoryName: "CI/CD & Deployment Automation",
-    description: "Building fast, reliable deployment pipelines with automated testing, zero-downtime releases, and supply-chain security.",
+    description: "Building fast, reliable deployment pipelines with automated testing, rolling releases, and supply-chain security.",
     iconName: "GitBranch",
     skills: [
       { name: "GitHub Actions", level: "Expert", featured: true, useCase: "Modular composite actions, keyless OIDC federation, SARIF PR alerts, step summary scorecards" },
-      { name: "Jenkins & GitLab CI", level: "Expert", featured: true, useCase: "Enterprise pipeline automation, parallel build runners, quality gate execution" },
-      { name: "Deployment Automation & Testing", level: "Expert", featured: true, useCase: "Blue/Green, Canary releases, automated rollbacks, zero-downtime database upgrades" }
+      { name: "Jenkins & GitLab CI", level: "Advanced", featured: true, useCase: "Pipeline automation, parallel build runners, quality gate execution" },
+      { name: "Deployment Automation & Testing", level: "Advanced", featured: true, useCase: "Blue/Green, Canary releases, automated rollbacks, controlled database upgrades" }
     ]
   },
   {
@@ -979,8 +979,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     iconName: "Activity",
     skills: [
       { name: "Prometheus, Grafana & Alertmanager", level: "Expert", featured: true, useCase: "RED/USE metrics, custom Grafana dashboards, Alertmanager routing, SLO/SLI tracking" },
-      { name: "Logging & Tracing (ELK / Loki)", level: "Expert", featured: true, useCase: "Grafana Loki, Promtail, LogQL, ELK Stack, CloudWatch, Application Insights, span tracing" },
-      { name: "Incident Response, RCA & MTTR", level: "Expert", featured: true, useCase: "Blameless Root Cause Analysis, MTTR reduction, incident runbooks, disaster recovery validation" }
+      { name: "Logging & Tracing (ELK / Loki)", level: "Advanced", featured: true, useCase: "Grafana Loki, Promtail, LogQL, ELK Stack, CloudWatch, Application Insights, span tracing" },
+      { name: "Incident Response, RCA & MTTR", level: "Advanced", featured: true, useCase: "Blameless Root Cause Analysis, MTTR reduction, incident runbooks, disaster recovery validation" }
     ]
   },
   {
@@ -988,19 +988,19 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     description: "Embedding security controls, vulnerability scanners, and supply-chain compliance directly into CI/CD workflows.",
     iconName: "ShieldCheck",
     skills: [
-      { name: "OWASP Top 10 & SAST (Semgrep / SonarQube)", level: "Expert", featured: true, useCase: "Static Application Security Testing, custom quality gates, code smell elimination" },
-      { name: "SCA & Vulnerability Scanners (Snyk / Trivy)", level: "Expert", featured: true, useCase: "Software Composition Analysis, container base image CVE scanning, Trivy suppression policies" },
-      { name: "Secrets & Supply-Chain (Gitleaks / Cosign / Syft)", level: "Expert", featured: true, useCase: "Gitleaks secret detection, Anchore Syft SBOM (SPDX/CycloneDX), Sigstore Cosign keyless signing" }
+      { name: "OWASP Top 10 & SAST (Semgrep / SonarQube)", level: "Advanced", featured: true, useCase: "Static Application Security Testing, custom quality gates, code smell elimination" },
+      { name: "SCA & Vulnerability Scanners (Snyk / Trivy)", level: "Advanced", featured: true, useCase: "Software Composition Analysis, container base image CVE scanning, Trivy suppression policies" },
+      { name: "Secrets & Supply-Chain (Gitleaks / Cosign / Syft)", level: "Advanced", featured: true, useCase: "Gitleaks secret detection, Anchore Syft SBOM (SPDX/CycloneDX), Sigstore Cosign keyless signing" }
     ]
   },
   {
     categoryName: "AI-Enabled DevOps & Operations",
-    description: "Leveraging AIOps, intelligent observability, AI-assisted development, and LLM infrastructure in production.",
+    description: "Leveraging AIOps, intelligent observability, AI-assisted development, and LLM infrastructure.",
     iconName: "Terminal",
     skills: [
-      { name: "AIOps & Intelligent Observability", level: "Expert", featured: true, useCase: "Automated anomaly detection, AI-assisted log analysis, intelligent incident response" },
-      { name: "LLM & AI Workload Infrastructure", level: "Expert", featured: true, useCase: "vLLM, Ollama runtime isolation, GPU VRAM optimization, TTFT latency tracking, vector DB (Qdrant)" },
-      { name: "AI-Assisted SDLC & Development", level: "Expert", featured: true, useCase: "Agentic SDLC workflows, automated RCA, script generation, automated test creation" }
+      { name: "AIOps & Intelligent Observability", level: "Proficient", featured: true, useCase: "Automated anomaly detection, AI-assisted log analysis, intelligent incident response" },
+      { name: "LLM & AI Workload Infrastructure", level: "Proficient", featured: true, useCase: "vLLM, Ollama runtime isolation, GPU VRAM optimization, TTFT latency tracking, vector DB (Qdrant)" },
+      { name: "AI-Assisted SDLC & Development", level: "Advanced", featured: true, useCase: "Agentic SDLC workflows, automated RCA, script generation, automated test creation" }
     ]
   }
 ];
@@ -1069,7 +1069,7 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
   {
     id: "aruhat-technologies",
     company: "Aruhat Technologies Pvt Ltd",
-    title: "Jr. Network Engineer",
+    title: "Junior Network Engineer",
     period: "Jun 2023 – Jul 2024",
     location: "Ahmedabad, Gujarat, India",
     isCurrent: false,
@@ -1100,7 +1100,7 @@ export const EDUCATION: EducationItem[] = [
   {
     id: "ganpat-university-msc",
     institution: "Ganpat University Department of Computer Science",
-    degree: "M.Sc. IT (IMS)",
+    degree: "M.Sc. IT (IMS) — 9.8 CGPA",
     specialization: "Server Administration & Infrastructure Management Services",
     period: "2020 – 2022",
     location: "Gujarat, India"
@@ -1108,8 +1108,8 @@ export const EDUCATION: EducationItem[] = [
   {
     id: "ganpat-university-bsc",
     institution: "Ganpat University Department of Computer Science",
-    degree: "B.Sc. IT (IMS)",
-    specialization: "Server Administration & Infrastructure Management Services",
+    degree: "B.Sc. IT (IMS) — 8.6 CGPA",
+    specialization: "Systems Administration, Computer Networks & Hardware Architecture",
     period: "2017 – 2020",
     location: "Gujarat, India"
   }

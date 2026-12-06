@@ -115,10 +115,10 @@ export default function SreSandbox() {
         "[00:01.800] [VELERO] Restoring PVCs, StatefulSets, Secrets, and Istio VirtualServices...",
         "[00:02.700] [K8S] 48/48 cluster objects reconciled. EBS CSI volumes re-attached and mounted.",
         "[00:03.400] [HEALTH] Health check probe passed (200 OK). Traffic routed back through Ingress.",
-        "[00:04.000] [RCA SUMMARY] Namespace fully restored in under 30s. Zero permanent data loss."
+        "[00:04.000] [RCA SUMMARY] Simulated DR drill completed. Namespace objects reconciled with zero data loss."
       ],
-      automatedAction: "Automated Velero disaster recovery restoration from immutable S3 backup with zero manual intervention.",
-      resolutionTime: "4.0s"
+      automatedAction: "Simulated Velero disaster recovery restoration from S3 backup (log playback).",
+      resolutionTime: "4.0s (simulated)"
     },
     {
       id: "istio-mesh-security",

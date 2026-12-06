@@ -36,8 +36,8 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
 
           <div className="flex items-center gap-2 sm:gap-3 flex-wrap">
             <a
-              href="/rahul_motvani_resume_fyerx.pdf"
-              download="rahul_motvani_resume_fyerx.pdf"
+              href="/Rahul_Motvani_Resume_2026.pdf"
+              download="Rahul_Motvani_Resume_2026.pdf"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-bold transition-colors cursor-pointer shadow-md"
             >
               <Download className="w-3.5 h-3.5" />

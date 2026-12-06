@@ -9,7 +9,7 @@
 *Character count: ~180 (Limit: 220)*
 
 ```text
-DevOps Engineer | AWS & Azure Cloud Infrastructure | Kubernetes, Terraform & CI/CD | DevSecOps, Linux & SRE Observability | Ex-Agile Logic Technovation
+DevOps Engineer | AWS & Azure Cloud Infrastructure | Kubernetes, Terraform & CI/CD | DevSecOps, Linux & SRE Observability | Agile Logic Technovation
 ```
 
 ---
@@ -41,7 +41,7 @@ Portfolio: rahul.techiking.com
 
 ## 3. Experience Updates (Field by Field)
 
-### A. Current Role: Agile Logic Technovations
+### A. Current Role: Agile Logic Technovation
 * **Title**: `DevOps Engineer`
 * **Employment type**: `Full-time`
 * **Location**: `Ahmedabad, Gujarat, India` (or Hybrid/Remote)
@@ -52,7 +52,7 @@ Portfolio: rahul.techiking.com
 • Deploy and operate Kubernetes microservices via Helm and Argo CD GitOps, implementing rolling deployment strategies, HPA policies, and pod disruption budgets for 99.9% service availability.
 • Build automated DevSecOps CI/CD pipelines in GitHub Actions and Jenkins, integrating shift-left scanning with Gitleaks, Semgrep, Trivy, and Checkov to block high-severity vulnerabilities prior to merge.
 • Implement production observability stacks using Prometheus, Grafana, Loki, and Alertmanager, configuring custom SLI/SLO dashboards and alert routing to streamline incident triage and post-incident reviews.
-• Automate operational toil using Python and Bash scripts for automated log rotation, resource tagging, and backup validation, saving an estimated 15+ engineering hours per week.
+• Automate operational toil using Python and Bash scripts for automated log rotation, resource tagging, and backup validation, saving an estimated 20 engineering hours per week.
 • Support containerized MLOps pipelines on Kubernetes, integrating model serving into automated delivery workflows.
 ```
 

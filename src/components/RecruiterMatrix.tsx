@@ -33,7 +33,7 @@ export default function RecruiterMatrix({ onOpenResume }: RecruiterMatrixProps) 
     devsecops: [
       "Automated Quality Gates blocking releases with CVSS > 7.0, OWASP Top 10 vulnerabilities, or hardcoded secrets (Gitleaks).",
       "Software Composition Analysis (SCA) via Snyk and Trivy for container base images and open-source packages.",
-      "SLSA Level 3 supply-chain security: Anchore Syft SBOM generation (SPDX/CycloneDX) and Sigstore Cosign keyless image signing.",
+      "SLSA-aligned supply-chain security: Anchore Syft SBOM generation (SPDX/CycloneDX) and Sigstore Cosign keyless image signing.",
       "TryHackMe Top 3% global rank with practical network penetration testing, WAFv2 ruleset tuning, and Linux hardening.",
       "Compliance enforcement: CIS AWS/Azure Benchmarks, non-root container runtimes, and least-privilege IAM/RBAC policies."
     ],
@@ -42,7 +42,7 @@ export default function RecruiterMatrix({ onOpenResume }: RecruiterMatrixProps) 
       "Bitbucket Data Center & microservice high-availability (HA) container setups with zero-downtime database engine upgrades.",
       "Blameless Root Cause Analysis (RCA) expertise resolving complex PostgreSQL CPU spikes and memory fragmentation.",
       "Kubernetes (AKS/EKS) autoscaling using HPA, PodAntiAffinity multi-zone scheduling, and resource limits.",
-      "Automated incident recovery playbooks and ArgoCD GitOps self-healing within 15 seconds."
+      "Automated incident recovery playbooks and ArgoCD GitOps self-healing via automated sync reconciliation."
     ],
     iac: [
       "Modular Terraform & AWS CDK framework for multi-region AWS and Azure resource provisioning.",
@@ -76,8 +76,8 @@ export default function RecruiterMatrix({ onOpenResume }: RecruiterMatrixProps) 
           
           <div className="mt-4 md:mt-0 flex items-center gap-2">
             <a
-              href="/rahul_motvani_resume_fyerx.pdf"
-              download="rahul_motvani_resume_fyerx.pdf"
+              href="/Rahul_Motvani_Resume_2026.pdf"
+              download="Rahul_Motvani_Resume_2026.pdf"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-bold transition-all cursor-pointer shadow-md"
             >
               <Download className="w-3.5 h-3.5" />
