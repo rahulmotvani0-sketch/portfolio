@@ -117,7 +117,7 @@ export const CANDIDATE_INFO = {
     tryhackme: "https://tryhackme.com/p/rahulmotvani8gma",
     availability: "Immediate / Remote",
   },
-  resumeLastUpdated: "September 2026",
+  resumeLastUpdated: "December 2026",
   atsKeywords: [
     "AWS", "ECS", "Lambda", "DynamoDB", "ALB", "API Gateway", "CloudWatch", "IAM", "VPC", "EC2", "S3", "RDS",
     "Azure", "AKS", "Application Insights", "Azure Monitor", "Azure VNet", "NSG", "Azure Key Vault", "Entra ID", "Azure RBAC",

@@ -158,7 +158,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
                 <div className="flex items-center gap-2">
                   <div className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
                   <span className="text-xs font-mono font-semibold text-slate-200">
-                    PRODUCTION CLOUD CONTROL PLANE
+                    CLOUD CONTROL PLANE (SIMULATED DEMO)
                   </span>
                 </div>
                 <div className="flex gap-1.5">
@@ -290,9 +290,9 @@ export default function Hero({ onOpenResume }: HeroProps) {
               {/* Console Footnote */}
               <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
                 <span className="flex items-center gap-1">
-                  <Terminal className="w-3.5 h-3.5 text-emerald-400" /> System: Stable
+                  <Terminal className="w-3.5 h-3.5 text-emerald-400" /> Simulated Demo Telemetry
                 </span>
-                <span>Location: Global Remote</span>
+                <span>Illustrative Reference Metrics</span>
               </div>
 
             </div>

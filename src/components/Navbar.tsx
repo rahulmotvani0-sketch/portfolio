@@ -80,7 +80,7 @@ export default function Navbar({ onOpenResume }: NavbarProps) {
                   {CANDIDATE_INFO.name}
                 </span>
                 <span className="text-[10px] sm:text-[11px] font-mono text-slate-400 flex items-center gap-1">
-                  <Cpu className="w-3 h-3 text-emerald-400 shrink-0" /> DevOps & DevSecOps Lead
+                  <Cpu className="w-3 h-3 text-emerald-400 shrink-0" /> DevOps Engineer
                 </span>
               </div>
             </a>

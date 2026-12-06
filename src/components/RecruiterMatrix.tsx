@@ -24,7 +24,7 @@ export default function RecruiterMatrix({ onOpenResume }: RecruiterMatrixProps) 
 
   const highlights = {
     all: [
-      "4+ years of hands-on experience architecting and operating high-volume enterprise SaaS cloud infrastructure.",
+      "4+ years of hands-on experience across IT systems, networking, Linux/Windows administration, and cloud/DevOps infrastructure.",
       "Dual AWS (ECS, Lambda, DynamoDB, ALB, API GW, WAFv2) and Azure (AKS, App Insights, Azure Monitor, RBAC) cloud capabilities.",
       "Modular Infrastructure as Code with Terraform & AWS CDK, automated remote state locking (S3/DynamoDB), and 6-hour drift detection.",
       "Shift-left DevSecOps & Supply Chain Security: SonarQube, Snyk, Trivy, Gitleaks, Anchore Syft (SBOM), and Sigstore Cosign keyless signing.",
